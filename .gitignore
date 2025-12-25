@@ -1,0 +1,17 @@
+# Preprocessed outputs
+preprocessing/*_preprocessing/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+
+# Notebook caches
+.ipynb_checkpoints/
+
+# OS/filesystem noise
+.DS_Store
+Thumbs.db
+
+# Virtual environments & local configs
+.env
+.venv
